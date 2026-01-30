@@ -1,0 +1,22 @@
+{
+  "initial_offer": {
+    "subject": "Skal du flytte? Få et uforpligtende tilbud fra MLflyt 🚚",
+    "body": "Hej {{name}},\n\nJeg så på {{source}}, at du skal flytte snart - først og fremmest tillykke med det nye sted!\n\nMit navn er [DIT NAVN] fra MLflyt, et lokalt flyttefirma i Aarhus. Vi hjælper folk som dig med at få en nem og stressfri flytning.\n\n🚚 HVAD VI TILBYDER:\n• Professionelle flyttemænd\n• Forsikret transport\n• Alt inklusiv: flyttebil, lift, og arbejdskraft\n• Ingen skjulte gebyrer\n\n💰 CIRKA PRIS FOR DIN FLYTNING:\n{{price_estimate}}\n\nDette er et ca. estimat baseret på {{rooms}} værelser. For en præcis pris kan jeg give dig et gratis besøg hvor vi gennemgår dine behov.\n\n📞 NÆSTE SKRIDT:\n1. Ring til mig på {{phone}}\n2. Eller svar på denne email\n3. Jeg kommer forbi og giver et fast tilbud\n\nVi har ledige tider i næste uge, så kontakt mig endelig hurtigst muligt hvis du vil sikre din flyttedato.\n\nBedste hilsner,\n[DIT NAVN]\nMLflyt\n{{phone}}\n{{website}}\n\nP.S. Vi har 5-stjernede anmeldelser på Trustpilot - du er i trygge hænder! 🌟"
+  },
+  "follow_up": {
+    "subject": "Opfølgning: Dit flyttetilbud fra MLflyt",
+    "body": "Hej {{name}},\n\nFor en uge siden sendte jeg dig et tilbud på din flytning fra {{from_address}}.\n\nJeg ville lige høre om:\n1. Har du fundet en flyttedato?\n2. Har du brug for et opdateret tilbud?\n3. Er der noget jeg kan hjælpe med?\n\nVi har stadig nogle ledige tider i denne måned hvis du stadig mangler hjælp til flytningen.\n\nRing eller skriv bare hvis du har spørgsmål!\n\nBedste hilsner,\n[DIT NAVN]\nMLflyt\n{{phone}}"
+  },
+  "corporate_offer": {
+    "subject": "Firmatilbud på flytning af medarbejdere - MLflyt",
+    "body": "Kære HR / Facility Manager,\n\nJeg så på Jobindex at I annoncerer stillinger med mulighed for relocation.\n\nMLflyt tilbyder firmaløsninger til virksomheder der flytter medarbejdere til Aarhus. Vi har erfaring med både:\n\n🏢 FIRMALØSNINGER:\n• Komplet flytning af medarbejdere og familier\n• Opbevaring af møbler under overgang\n• Koordinering med internationale flyttefirmaer\n• Fast pris og én kontaktperson\n\n💼 FORDELE FOR JER:\n• Medarbejderen får en god start i Aarhus\n• I slipper for koordinering\n• Professionel service der afspejler jeres virksomhed\n• Rabat ved flere flytninger\n\nKunne det være interessant at få en uforpligtende snak om hvordan vi kan hjælpe jeres kommende medarbejdere?\n\nJeg kan kontaktes på {{phone}} eller denne email.\n\nBedste hilsner,\n[DIT NAVN]\nMLflyt\n{{phone}}\n{{website}}"
+  },
+  "dba_quick_offer": {
+    "subject": "Skal du have ryddet ud HURTIGT? - MLflyt kan hjælpe! 🚚",
+    "body": "Hej {{name}},\n\nJeg så din annonce på DBA hvor du skriver at du 'skal flytte hurtigt' og skal af med dine ting.\n\nHvis du har brug for at få ryddet helt ud eller flyttet til nyt sted KAN VI HJÆLPE:\n\n⚡ HURTIGE LØSNINGER:\n• Flytning med kort varsel\n• Rydning af lejlighed\n• Bortskaffelse af møbler\n• Opbevaring hvis nødvendigt\n\n💰 PRIS:\n{{price_estimate}} (kan justeres efter behov)\n\nVi kan være klar hurtigt - kontakt mig på {{phone}} for at aftale detaljer!\n\nBedste hilsner,\n[DIT NAVN]\nMLflyt\n{{phone}}"
+  },
+  "confirmation": {
+    "subject": "Bekræftelse: Din flytning er booket med MLflyt ✓",
+    "body": "Hej {{name}},\n\nTak fordi du valgte MLflyt!\n\n📋 DINE FLYTTEDETALJER:\nFra: {{from_address}}\nTil: {{to_address}}\nDato: {{move_date}}\n\n⏰ VI MØDES:\nVores flyttehold ankommer kl. 8:00 på afhentningsadressen.\n\n📦 HUSK AT:\n• Pak dine ting i kasser (eller tilkøb pakning)\n• Sørg for parkering til flyttebilen\n• Vær til stede eller hav en kontaktperson klar\n\n💳 BETALING:\nBetaling sker efter flytningen er færdig.\n\nHar du spørgsmål inden da, så skriv eller ring bare!\n\nVi glæder os til at hjælpe dig med flytningen.\n\nBedste hilsner,\n[DIT NAVN]\nMLflyt\n{{phone}}"
+  }
+}

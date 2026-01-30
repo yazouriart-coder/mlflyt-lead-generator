@@ -1,0 +1,73 @@
+{
+  "tool": "MLflyt Lead Generator",
+  "version": "1.0",
+  "created": "2026-01-30",
+  "mlflyt": {
+    "company_name": "MLflyt",
+    "email": "kontakt@mlflyt.dk",
+    "phone": "+45 XX XX XX XX",
+    "website": "https://mlflyt.dk",
+    "base_price": 1500,
+    "price_per_km": 8,
+    "price_per_room": 500,
+    "service_areas": [
+      "Aarhus",
+      "Århus",
+      "Odense",
+      "København",
+      "Aalborg",
+      "Randers",
+      "Viby",
+      "Tilst",
+      "Lystrup",
+      "Skødstrup"
+    ]
+  },
+  "scraping": {
+    "boligsiden_enabled": false,
+    "jobindex_enabled": false,
+    "dba_enabled": false,
+    "facebook_enabled": false,
+    "check_interval_hours": 12,
+    "notes": "Sæt til 'true' når du er klar til at aktivere scraping"
+  },
+  "filters": {
+    "min_rooms": 1,
+    "max_rooms": 10,
+    "areas": [
+      "Aarhus",
+      "Århus",
+      "Odense",
+      "København",
+      "Aalborg"
+    ],
+    "exclude_words": [
+      "container",
+      "rydning",
+      "dødsbo",
+      "gratis"
+    ]
+  },
+  "email": {
+    "smtp_server": "smtp.gmail.com",
+    "smtp_port": 587,
+    "username": "DIN_EMAIL@gmail.com",
+    "password": "DIN_APP_PASSWORD",
+    "sender_name": "MLflyt",
+    "auto_send": false,
+    "notes": "IMPORTANT: For Gmail skal du bruge en 'App Password' ikke din normale password"
+  },
+  "scoring": {
+    "has_email": 30,
+    "has_phone": 20,
+    "has_move_date": 25,
+    "specified_rooms": 15,
+    "in_service_area": 10,
+    "dba_listing": 35
+  },
+  "limits": {
+    "max_emails_per_day": 50,
+    "min_delay_between_emails_seconds": 30,
+    "respect_robots_txt": true
+  }
+}
